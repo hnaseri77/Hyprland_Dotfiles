@@ -3,8 +3,8 @@ export TERMINAL=kitty
 export EDITOR=nvim
 export VISUAL=nvim
 export BROWSER=brave-browser
-export FILEMANAGER=dolphin
-export FILE_MANAGER=dolphin
+export FILEMANAGER=luciole
+export FILE_MANAGER=luciole
 
 
 
